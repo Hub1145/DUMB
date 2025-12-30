@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Your Profile</title>
+    <link rel="stylesheet" href="../public/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="signup-box">
+            <h2>Complete Your Profile</h2>
+            <div id="error-container" class="message error" style="display:none;"></div>
+            <form action="../../src/user/submit_verification.php" method="POST" enctype="multipart/form-data">
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="full_name">Full Name</label>
+                        <input type="text" id="full_name" name="full_name" placeholder="Enter Full Name" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username" placeholder="Enter User Name" required>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter Email Address" required>
+                </div>
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="dob">Date of Birth</label>
+                        <input type="date" id="dob" name="dob" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="country">Country</label>
+                        <select id="country" name="country" required>
+                            <option value="">Select Country</option>
+                            <option value="US">United States</option>
+                            <option value="GB">United Kingdom</option>
+                            <option value="IE">Ireland</option>
+                            <!-- Add more countries as needed -->
+                        </select>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label for="ssn">SSN</label>
+                    <input type="text" id="ssn" name="ssn" placeholder="Enter SSN" required>
+                </div>
+                <div class="input-group">
+                    <label for="photo">Clear Photo of Yourself</label>
+                    <input type="file" id="photo" name="photo" accept="image/*" required>
+                </div>
+                <div class="input-group">
+                    <label for="id_card">Valid ID Card</label>
+                    <input type="file" id="id_card" name="id_card" accept="image/*,.pdf" required>
+                </div>
+                <button type="submit" class="btn">Submit for Verification</button>
+            </form>
+        </div>
+    </div>
+    <script src="../public/js/handle_errors.js"></script>
+</body>
+</html>

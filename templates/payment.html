@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make a Deposit</title>
+    <link rel="stylesheet" href="../public/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="signup-box">
+            <h2>Make a Deposit</h2>
+            <div class="payment-instructions">
+                <p>To activate your account, please deposit a minimum of <strong>$100 USDT</strong> to the following wallet address.</p>
+                <p>Please use the TRC-20 (Tron) network.</p>
+                <div class="wallet-address">
+                    <label>USDT (TRC-20) Wallet Address:</label>
+                    <input type="text" value="YOUR_WALLET_ADDRESS_HERE" readonly>
+                    <button onclick="copyAddress()">Copy Address</button>
+                </div>
+                <p>After making the deposit, please paste the transaction ID (TxID) below and submit it for confirmation.</p>
+            </div>
+            <form action="../../src/payment/confirm_payment.php" method="POST">
+                <div class="input-group">
+                    <label for="amount">Amount (USDT)</label>
+                    <input type="number" id="amount" name="amount" min="0.01" step="0.01" placeholder="Enter deposit amount" required>
+                </div>
+                <div class="input-group">
+                    <label for="transaction_id">Transaction ID (TxID)</label>
+                    <input type="text" id="transaction_id" name="transaction_id" placeholder="Paste your transaction ID here" required>
+                </div>
+                <button type="submit" class="btn">Submit Payment Confirmation</button>
+            </form>
+        </div>
+    </div>
+    <script>
+        function copyAddress() {
+            const walletAddressInput = document.querySelector('.wallet-address input');
+            walletAddressInput.select();
+            walletAddressInput.setSelectionRange(0, 99999); // For mobile devices
+            document.execCommand('copy');
+            alert('Address copied to clipboard!');
+        }
+    </script>
+</body>
+</html>

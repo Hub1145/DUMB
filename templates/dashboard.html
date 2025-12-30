@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="../public/css/style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>My Account</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active"><a href="#">Dashboard</a></li>
+                    <li><a href="#">Profile & Verification</a></li>
+                    <li><a href="#">Payment History</a></li>
+                    <li><a href="#">Support</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="/src/auth/logout.php">Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <main class="main-content">
+            <header class="main-header">
+                <h1>Welcome, [Username]!</h1>
+            </header>
+            <section class="content-area">
+                <div class="widget">
+                    <h3>Account Status</h3>
+                    <p>Your account is currently: <strong>ACTIVE</strong></p>
+                </div>
+                <div class="widget">
+                    <h3>Next Steps</h3>
+                    <p>You can now explore the investment, loan, or employment opportunities available to you.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

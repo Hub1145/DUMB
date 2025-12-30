@@ -1,0 +1,8 @@
+# Prevent script execution in this directory
+<FilesMatch "\.(php|php2|php3|php4|php5|php6|php7|phps|phtml|cgi|pl|py|sh|exe|asp|aspx|jsp)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Optional: Disable directory listing
+Options -Indexes
